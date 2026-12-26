@@ -1,4 +1,4 @@
-# lm9edem · Blue-team / defense operations console 4 Dewdropper
+# lm9edem · Blue-team / defense operations console
 
 lm9edem is an offline defense console for attack-defense scenarios/competitions. It hardens your vulnbox, watches every service and every flag that leaves it, shows you how each attack worked, and lets you block and patch without losing points.
 
